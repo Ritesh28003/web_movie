@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MovieHub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🔝 Navbar -->
+<nav class="navbar navbar-dark bg-dark px-3">
+  <span class="navbar-brand">🎬 MovieHub</span>
+
+  <div>
+    <button class="btn btn-warning me-2" onclick="showFavorites()">
+      ⭐ Favorites
+    </button>
+  </div>
+</nav>
+
+<!-- 🎯 Hero -->
+<div class="hero text-center py-5">
+  <h1>Discover Movies</h1>
+  <p>Search, explore & watch trailers instantly</p>
+</div>
+
+<!-- 🔍 Search -->
+<div class="container mb-4">
+  <input type="text" id="searchInput" class="form-control"
+    placeholder="Search movies..." oninput="searchMovies()">
+</div>
+
+<!-- ⏳ Loader -->
+<div id="loader" class="text-center"></div>
+
+<!-- 🎬 Movies -->
+<div class="container">
+  <div class="row" id="moviesContainer"></div>
+</div>
+
+<!-- 🎥 Movie Modal -->
+<div class="modal fade" id="movieModal">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-body" id="modalContent"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ⭐ Favorites Modal -->
+<div class="modal fade" id="favModal">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+      <div class="modal-header">
+        <h5>⭐ Your Favorites</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" id="favContent"></div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
